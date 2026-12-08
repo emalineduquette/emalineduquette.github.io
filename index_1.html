@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emaline Duquette | Communication Studies ePortfolio</title>
+<meta name="description" content="Professional ePortfolio of Emaline Duquette, Communication Studies major at Ohio University, singer/songwriter, and social media and marketing communicator.">
+<style>
+  :root{
+    --ink:#24182f; --muted:#5f5468; --paper:#fbf8f4; --card:#ffffff;
+    --plum:#5b2a86; --plum-dark:#3f1c5e; --plum-soft:#efe6f7; --gold:#c9963b; --line:#e6dfe9;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+  a{color:var(--plum)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,248,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+  .brand{font-family:Georgia,serif;font-weight:bold;font-size:19px;color:var(--plum-dark);text-decoration:none;white-space:nowrap}
+  .links{display:flex;gap:22px}
+  .links a{color:var(--ink);text-decoration:none;font-size:15px}
+  .links a:hover{color:var(--plum)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:15px;color:var(--ink);cursor:pointer}
+
+  /* hero */
+  .hero{padding:72px 0 64px;background:linear-gradient(160deg,var(--plum-soft) 0%,var(--paper) 60%)}
+  .hero .wrap{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center}
+  .photo{width:280px;height:340px;border-radius:18px;overflow:hidden;background:var(--plum);box-shadow:0 18px 40px rgba(63,28,94,.22);position:relative}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font:bold 72px Georgia,serif;z-index:0}
+  .photo img{position:relative;z-index:1}
+  .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--plum);font-weight:600;margin-bottom:10px}
+  .hero h1{font-size:52px;color:var(--plum-dark)}
+  .tagline{font-size:20px;color:var(--muted);margin:0 0 22px}
+  .tagline span{color:var(--gold);padding:0 6px}
+  .buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+  .btn.solid{background:var(--plum);color:#fff}
+  .btn.solid:hover{background:var(--plum-dark)}
+  .btn.ghost{border:1.5px solid var(--plum);color:var(--plum)}
+  .btn.ghost:hover{background:var(--plum-soft)}
+
+  /* sections */
+  section{padding:72px 0;border-top:1px solid var(--line)}
+  section h2{font-size:36px;color:var(--plum-dark)}
+  .lead{color:var(--muted);max-width:720px;margin:0 0 36px}
+
+  /* learning outcomes */
+  .lo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;margin-bottom:24px;box-shadow:0 2px 10px rgba(36,24,47,.04)}
+  .lo-tag{display:inline-block;background:var(--plum);color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+  .lo h3{font-size:24px}
+  .lo .statement{font-style:italic;color:var(--muted);margin:-4px 0 18px}
+  .desc{background:var(--plum-soft);border-left:4px solid var(--plum);padding:14px 18px;border-radius:0 10px 10px 0;margin:0 0 18px}
+  .desc strong{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--plum);margin-bottom:4px}
+  details{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+  summary{cursor:pointer;font-weight:600;color:var(--plum-dark);list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+";display:inline-block;width:22px;color:var(--gold);font-weight:700}
+  details[open] summary::before{content:"\2212"}
+  details .ra{margin-top:14px}
+  details .ra h4{font-family:Georgia,serif;font-size:18px;margin:0 0 12px}
+
+  /* grids */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+  .card h3{font-size:21px;color:var(--plum-dark)}
+  ul.clean{list-style:none;padding:0;margin:0}
+  ul.clean li{padding:9px 0;border-bottom:1px solid var(--line)}
+  ul.clean li:last-child{border-bottom:none}
+  .code{display:inline-block;min-width:92px;font-weight:600;color:var(--plum);font-variant-numeric:tabular-nums}
+  .courses{columns:2;column-gap:36px}
+  .courses li{break-inside:avoid}
+  .meta{color:var(--muted);font-size:15px}
+
+  /* contact + footer */
+  .contact{text-align:center}
+  .contact .buttons{justify-content:center}
+  footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+  @media (max-width:820px){
+    .links{display:none;position:absolute;top:60px;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;border-bottom:1px solid var(--line)}
+    .links.open{display:flex}
+    .links a{padding:14px 24px;border-top:1px solid var(--line)}
+    .menu-btn{display:block}
+    .hero{padding:44px 0}
+    .hero .wrap{grid-template-columns:1fr;gap:28px;text-align:center}
+    .photo{margin:0 auto;width:220px;height:270px}
+    .hero h1{font-size:40px}
+    .buttons{justify-content:center}
+    .grid2{grid-template-columns:1fr}
+    .courses{columns:1}
+    section{padding:52px 0}
+    section h2{font-size:30px}
+    .lo{padding:24px 20px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Emaline Duquette</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="links" onclick="var l=document.getElementById('links');var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+    <div class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#outcomes">Learning Outcomes</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="photo">
+      <div class="initials" aria-hidden="true">ED</div>
+      <img src="headshot.jpg" alt="Emaline Duquette" onerror="this.style.display='none'">
+    </div>
+    <div>
+      <div class="eyebrow">Communication Studies ePortfolio · Ohio University</div>
+      <h1>Emaline Duquette</h1>
+      <p class="tagline">Communication Studies student exploring digital media, content strategy, and music industry communication</p>
+      <p>Senior Communication Studies major with a Marketing minor and Social Media Certificate, graduating May 2027. I help artists and organizations grow their audiences and connect with their communities.</p>
+      <div class="buttons">
+        <a class="btn solid" href="resume.pdf" target="_blank" rel="noopener">View my résumé</a>
+        <a class="btn ghost" href="#outcomes">See my work</a>
+        <a class="btn ghost" href="https://emalinemusic.com" target="_blank" rel="noopener">My music</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About Me</h2>
+    <div class="grid2">
+      <div>
+        <p>I am a senior Communication Studies major and Marketing minor with a certificate in Social Media at Ohio University, graduating May 2027. I am drawn to public relations, digital content, social media, and marketing in the music industry and nonprofits.</p>
+        <p>As an independent musician, I have managed my own social media, marketing, and booking, giving me hands-on experience in content strategy, audience growth, and event coordination. I also helped plan and emcee Eat Well, Do Good, a fundraiser that raised over $1,000 for My Sister's Place. Outside of class, I have worked customer-facing roles and volunteered for causes like food insecurity relief and Blood Cancer United.</p>
+        <p>I want to use my creativity and communication skills to help artists and organizations grow their audiences and connect with their communities.</p>
+      </div>
+      <div class="card">
+        <h3>Professional Interests</h3>
+        <ul class="clean">
+          <li>Public relations</li>
+          <li>Digital content and social media strategy</li>
+          <li>Music industry marketing</li>
+          <li>Nonprofit communication</li>
+          <li>Event planning and hosting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="outcomes">
+  <div class="wrap">
+    <h2>Communication Studies Learning Outcomes</h2>
+    <p class="lead">The School of Communication Studies has three Learning Outcomes. For each one, I chose a piece of my work and wrote a Reflective Argument explaining how it shows what I learned.</p>
+
+    <article class="lo">
+      <span class="lo-tag">LO1</span>
+      <h3>Effective Communication</h3>
+      <p class="statement">Develop and deliver compelling and mindful messages appropriate to audience, purpose, and context.</p>
+      <div class="desc"><strong>Artifact Description</strong>This Artifact is my Information Gathering Interview reflection from COMS 1020. The assignment asked me to interview a faculty member about his career and gather advice for my own future. I researched, planned the questions, conducted the interview, and wrote the reflection on my own.</div>
+      <a class="btn solid" href="lo1-artifact.pdf" target="_blank" rel="noopener">Open the Artifact (PDF)</a>
+      <details>
+        <summary>Read my Reflective Argument</summary>
+        <div class="ra">
+          <h4>Develop and deliver compelling and mindful messages appropriate to audience, purpose, and context.</h4>
+          <p>I think that the information-gathering interview I completed in COMS 1020 best demonstrates this Learning Outcome. Many of the assignments I have completed during my time at Ohio University require me to communicate well, but this assignment required me to plan a real conversation with a real person and adjust accordingly if things didn't go as I had planned.</p>
+          <p>For this assignment, I interviewed my faculty advisor. I asked him about his career and asked him for advice about my future. Before I conducted the interview, I read an article he had published and wrote a summary about it in order to be better prepared for the interview.</p>
+          <p>If I am being fully honest, I felt nervous going into the interview. His research is about language, national identity, and politics in Turkey and the Middle East. These subjects are very different from what I have studied in the past and my personal interests. I was not sure if we would connect. Instead of just asking him basic questions, I decided to use his article to come up with questions. One of the questions I asked him was why he studies rhetoric outside of the U.S. and Europe. I think that showed him I actually cared about his work, and it made the conversation feel a lot more natural.</p>
+          <p>I also made sure that the interview did what it was supposed to do, which was to help me figure out my next steps after school. I asked my faculty advisor how he balanced school and his personal life at my age, what advice he had for getting into my preferred field, and whether it is normal to feel anxious about graduating.</p>
+          <p>One thing that really surprised me was learning that remote jobs can be harder to get than in-person ones. This is because people from all over the world apply instead of only people in a certain area. My faculty advisor told me to use my in-person connections and the Bobcat Alumni Network to make this easier, which I'm definitely going to do.</p>
+          <p>The interview did not go perfectly, though. Halfway through, my laptop battery began to die. I asked my interviewee if it was okay for me to turn my camera off so we didn't lose connection, apologized, and explained what happened. He was very understanding. That moment showed me that being honest and respectful can save a conversation even when something goes wrong.</p>
+          <p>This interview also shows how I have grown. In COMS 1020, I said that I needed to work on active listening skills because I tend to space out. Having my interview questions prepared ahead of time let me focus on actually listening to his answers instead of thinking about what to say next.</p>
+          <p>If I completed this project again, I think I would plan better, and I would charge my laptop. In COMS 1020, I also said I need to stop leaving things until the last minute, and this was a good reminder of why.</p>
+          <p>This skill really matters to me as a singer/songwriter. I talk to venue owners and other musicians, and each of them needs a different approach. Whether I'm networking, interviewing for a job, or booking a show, I now know to research who I'm talking to, know what I want out of the conversation, and be ready to adapt when things don't go as planned.</p>
+        </div>
+      </details>
+    </article>
+
+    <article class="lo">
+      <span class="lo-tag">LO2</span>
+      <h3>Collaboration</h3>
+      <p class="statement">Communicate collaboratively in groups and organizations.</p>
+      <div class="desc"><strong>Artifact Description</strong>This Artifact is the Event Action Plan for Eat Well, Do Good, a fundraising event my group planned and held for My Sister's Place in COMS 4050, which raised over $1,000. My roles were Donation Outreach, Donation Pickup, Music Coordinator, and Emcee. I asked local businesses to donate items and gift cards for raffle baskets, picked up the donations, and was the host of the event.</div>
+      <a class="btn solid" href="lo2-artifact.pdf" target="_blank" rel="noopener">Open the Artifact (PDF)</a>
+      <details>
+        <summary>Read my Reflective Argument</summary>
+        <div class="ra">
+          <h4>Communicate collaboratively in groups and organizations.</h4>
+          <p>My event planning class project from COMS 4050 is my best example of this Learning Outcome. My group planned and held a real event to raise money for My Sister's Place, a local domestic violence shelter. We had to work together as a team and work with local businesses and a real non-profit organization.</p>
+          <p>My Artifact for this is the Event Action Plan my group created for Eat Well, Do Good for Her, our fundraising event for My Sister's Place. I had many roles in the group: Donation Outreach, Donation Pickup, Music Coordinator, and Emcee.</p>
+          <p>As the head Donation Outreach coordinator, I reached out to local businesses and asked them to donate items and gift cards to add to raffle baskets. Asking for donations can be awkward. I had to professionally explain what group I was a part of, why My Sister's Place matters and should matter to them all in a short message. If the business wanted to donate, I arranged pickup for all but 2 or 3 of the donations we received.</p>
+          <p>Being the emcee meant that I was the live voice of the event. I had to keep things moving, keep the crowd engaged and having fun, and make sure that everyone knew what we were raising money for. This worked because I have an outgoing personality and I am experienced with performing on stage. What made this a challenge was that our class was online, and most of my group had never seen each other in person until the day of the event. We all stayed on the same page by holding weekly Teams meetings outside of class and through a group chat. We planned a whole event together without ever being in the same room, and when we finally met, we all knew exactly what to do.</p>
+          <p>We raised over $1,000 for My Sister's Place. That could not have happened if everyone had not done their part. The donations I collected mattered more than if I had done this project alone because the rest of my group ended up turning them into beautiful raffle baskets. My job as emcee only worked because we had everything ready to go before the event.</p>
+          <p>This project also shows how I've grown. I admit that I'm a major procrastinator. This project proved that I was able to work past that flaw. With donation pickups, I couldn't put things off. Businesses were expecting me to show up at a certain time, and my group was counting on me to have the donations ready for the raffle baskets to be created.</p>
+          <p>If I did this project again, I would do a more equal job of delegating the work between group members. I took on a lot of the work myself, and spreading the work out more evenly across the group would have made things much less stressful for me. We unfortunately had a group member who failed to participate in a majority of the project, so that complicated this.</p>
+          <p>This project really mattered to me because, as a musician, my upcoming career path post-graduation is highly collaborative. I speak with other musicians, venue managers, sound engineers, and my audiences to make every show I do better than the last. Any communications job will put me on teams, and I will likely be working with clients. This project showed me how to be a group member that others can count on.</p>
+        </div>
+      </details>
+    </article>
+
+    <article class="lo">
+      <span class="lo-tag">LO3</span>
+      <h3>Equity, Justice &amp; Inclusion</h3>
+      <p class="statement">Communicate across difference to foster equity, justice, and inclusion.</p>
+      <div class="desc"><strong>Artifact Description</strong>This Artifact is a video presentation on food deserts and food pantries that I created as a service-learning project for CAS 2130C (Career Strategies: Internship and Job Mapping). It explains what food deserts are, who they affect, and how food pantries help. I completed the research, script, and video on my own.</div>
+      <div style="position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000;margin-bottom:10px"><iframe src="https://www.youtube.com/embed/ExpltR-qdh4" title="Service-learning video presentation on food deserts and food pantries" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <a class="btn ghost" href="https://youtu.be/ExpltR-qdh4" target="_blank" rel="noopener">Watch on YouTube</a>
+      <details>
+        <summary>Read my Reflective Argument</summary>
+        <div class="ra">
+          <h4>Communicate across difference to foster equity, justice, and inclusion.</h4>
+          <p>My video presentation for my service learning project on food pantries and food deserts from CAS 2130C Career Strategies: Internship and Job Mapping is my best example of this Learning Outcome. Food deserts are areas where people cannot easily source healthy food at affordable prices. This is usually due to issues with money, transportation, or just geographical location. Working on this project meant that I was speaking about people whose everyday lives might be very different from my own in a way that was accurate and respectful.</p>
+          <p>This video was a service-learning project. I connected what I had learned from class to work in my local community. I completed this project completely on my own, including research, writing, creating the script and visuals for the presentation, and putting the video together. The final video explained what food deserts are, who they affect, and how food pantries help fill the gap in these areas.</p>
+          <p>Researching this topic showed me how much I did not know going in. Before this project, I knew how hard it can be for some people just to get to a grocery store and that many families depend on food pantries, but I did not know how far these difficulties went.</p>
+          <p>Another important thing I learned is how much words matter. It is very easy to speak about people in poverty in a way that sounds like pity or judgment. In my video, I tried to focus on the real problems I wanted to cover instead of making it sound like people in poverty were doing something wrong. This project reminded me how important it is to really pay attention to people with different lives from mine. I am proud of how this project ended up. If I did it again, I would share it with more people than just my professor.</p>
+          <p>This project really matters to me because, as a musician, I have a platform. I want to be able to use my platform to help people. Having a deeper understanding of food pantries and food deserts helps me know more about how to help those in need.</p>
+        </div>
+      </details>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience &amp; Involvement</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Meaningful Experiences</h3>
+        <ul class="clean">
+          <li><strong>Musician &amp; Independent Content Creator</strong> <span class="meta">(2018–present)</span><br><span class="meta">I write, perform, and book my own shows, and I manage content, SEO, and audience growth across my social media platforms.</span></li>
+          <li><strong>Eat Well, Do Good (COMS 4050)</strong><br><span class="meta">Donation Outreach lead, Donation Pickup, Music Coordinator, and Emcee for a fundraiser that raised over $1,000 for My Sister's Place.</span></li>
+          <li><strong>Ohio Is Home, Cashier &amp; Keyholder</strong> <span class="meta">(2025–present)</span><br><span class="meta">Create and schedule social media content to promote products, and keep the team aligned with daily updates on Slack.</span></li>
+          <li><strong>College Book Store Inc., Service Desk Associate &amp; Cashier</strong> <span class="meta">(2023–2025)</span><br><span class="meta">Resolved customer concerns in real time using active listening and problem-solving.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>University &amp; Community Involvement</h3>
+        <ul class="clean">
+          <li><strong>Ohio University Jazz Ensembles, Jazz 1</strong><br><span class="meta">Vocalist, 2025–present</span></li>
+          <li><strong>Community Musical Theatre</strong><br><span class="meta">Performer in the Athens area for several years</span></li>
+          <li><strong>Federal Valley Resource Center</strong><br><span class="meta">Volunteer, 2021–present: community events and donation intake and distribution</span></li>
+          <li><strong>Volunteer, Blood Cancer United</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:24px">
+      <h3>Awards &amp; Achievements</h3>
+      <ul class="clean">
+        <li>Raised over $1,000 for My Sister's Place as Donation Outreach lead and Emcee for Eat Well, Do Good</li>
+        <li>Vocalist, Ohio University Jazz 1 (2025–present)</li>
+        <li>Earning a Marketing minor and Social Media Certificate alongside my Communication Studies major</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <p class="lead">Communication Studies, Scripps College of Communication, Ohio University · Marketing Minor · Social Media Certificate · Expected May 2027</p>
+    <div class="card" style="margin-bottom:24px">
+      <h3>Communication Studies Coursework</h3>
+      <ul class="clean courses">
+        <li><span class="code">COMS 1020</span> Introduction to Undergraduate Communication Studies</li>
+        <li><span class="code">COMS 1030</span> Fundamentals of Public Speaking</li>
+        <li><span class="code">COMS 1100</span> Communication Among Cultures</li>
+        <li><span class="code">COMS 2020</span> Communication and Persuasion</li>
+        <li><span class="code">COMS 2050</span> Techniques of Group Discussion</li>
+        <li><span class="code">COMS 2060</span> Communication in Interpersonal Relationships</li>
+        <li><span class="code">COMS 2150</span> Argumentative Analysis and Advocacy</li>
+        <li><span class="code">COMS 2350</span> Introduction to Communication Theory</li>
+        <li><span class="code">COMS 3200</span> Communication and New Technology</li>
+        <li><span class="code">COMS 3250</span> Communication Technology and Organizing</li>
+        <li><span class="code">COMS 3420</span> Qualitative Inquiry in Communication</li>
+        <li><span class="code">COMS 3500</span> Introduction to Organizational Communication</li>
+        <li><span class="code">COMS 3620</span> Rhetorical Inquiry and Criticism</li>
+        <li><span class="code">COMS 4020</span> Communication Career Readiness</li>
+        <li><span class="code">COMS 4050</span> Communication Strategy in Meetings and Event Planning</li>
+        <li><span class="code">COMS 4060</span> Advanced Interpersonal Communication</li>
+        <li><span class="code">COMS 4800</span> Capstone Seminar in Communication</li>
+      </ul>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h3>Marketing Minor</h3>
+        <ul class="clean">
+          <li><span class="code">MKT 2020</span> Marketing Principles</li>
+          <li><span class="code">MKT 3020</span> Consumer Marketing</li>
+          <li><span class="code">MKT 3580</span> Foundations of Professional Sales</li>
+          <li><span class="code">MKT 4300</span> Digital Marketing and Sales Strategies</li>
+          <li><span class="code">MKT 4550</span> Achieving Customer Satisfaction and Service Excellence</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Social Media Certificate</h3>
+        <ul class="clean">
+          <li><span class="code">COMS 3200</span> Communication and New Technology</li>
+          <li><span class="code">COMS 3250</span> Communication Technology and Organizing</li>
+          <li><span class="code">JOUR 2500</span> Introduction to Advertising and Public Relations</li>
+          <li><span class="code">MDIA 2113</span> Social Media Introduction</li>
+          <li><span class="code">MDIA 3122</span> Content Curation</li>
+          <li><span class="code">MDIA 4120</span> Advanced Social Media</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's Connect</h2>
+    <p class="lead" style="margin:0 auto 8px">I'd love to hear about opportunities in PR, social media, and marketing for music and nonprofits.</p>
+    <div class="buttons">
+      <a class="btn solid" href="https://emalinemusic.com" target="_blank" rel="noopener">emalinemusic.com</a>
+      <a class="btn ghost" href="https://www.instagram.com/emalinemusic" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn ghost" href="https://www.tiktok.com/@emalinemusic" target="_blank" rel="noopener">TikTok</a>
+      <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Emaline Duquette · Communication Studies ePortfolio, Ohio University</footer>
+
+</body>
+</html>
